@@ -1,256 +1,56 @@
-\chapter{测试}
+\chapter{绪论}
 
-\section{文字测试}
+\section{研究背景与意义}
+\label{1.1}
 
-这是武汉大学学位论文模版，欢迎使用。
+图像修复是一种常见的数字图像处理技术，同时也是计算机视觉中的一个核心问题。它的目的是利用合理的内容来恢复受损图像中存在缺陷的部分，诸如噪声、划痕、褪色等，使得修复后的图像更加清晰真实，多年来一直是图像处理中的热门任务。在实际应用中，图像修复的需求非常广泛。例如，在人们日常生活中，很多人珍藏一些旧照片，但这些照片可能经历了岁月的洗礼，存在各种缺陷。通过数字化图像修复技术，人们可以将这些珍贵的照片修复成原来的样子。在医学影像领域中，通过对医学影像中的缺陷进行修复，可以提高疾病诊断的准确性和可靠性。在视频编码和视频修复中，对图像缺陷进行修复可以减小视频传输中的数据量，提高视频的压缩比率，从而实现更高效的视频传输和存储。因此，图像修复已成为人类日常生活中必不可少的一项技术。
 
-This is Wuhan University thesis template, welcome to use!
 
-\section{公式}
 
-\subsection{算符、希腊字母}
+综上所述，图像修复任务一直是计算机视觉领域当中的研究热点，在人们的生产生活中具有十分重要的作用。随着深度学习的快速发展，深度神经网络可以模拟人类对于受损区域的理解和推断能力，为图像修复技术的发展带来了新的前景。然而，在面对复杂场景下，受损图像往往缺乏足够的先验信息，基于上下文先验信息和基于结构先验的深度学习的方法面对恢复丰富的纹理细节和还原正确的语义信息时仍然存在障碍。针对上述挑战，本文提出的基于参考图像的图像修复任务不仅可以为图像修复领域提供新的研究内容与方法，同时也可以给计算机视觉领域和多媒体应用中的场景提供技术支撑，具有重要的学术研究和广泛的应用价值。
 
-\[\sum\prod\int\iint\alpha\beta\gamma\xi\zeta\eta\epsilon\varepsilon\theta\vartheta
-  \phi\varphi\psi\]
 
 
-\subsection{几类数学字母表}
 
-\begin{itemize}
-  \item \verb|\mathcal|: $\mathcal{ABCDEFGHIJKLMNOPQRSTUVWXYZ}$
-  \item \verb|\mathscr|: $\mathscr{ABCDEFGHIJKLMNOPQRSTUVWXYZ}$
-  \item \verb|\mathbb|: $\mathbb{ABCDEFGHIJKLMNOPQRSTUVWXYZ}$
-\end{itemize}
+\section{国内外研究现状}
+\label{1.2}
 
+\subsection{基于无监督领域自适应的语义分割方法}
 
-\subsection{（不）带编号单行公式}
 
-Use \texttt{equation} environment:
-\begin{equation}
-  a^2 + b^2 = c^2.
-\end{equation}
+\subsection{基于测试时间领域自适应的语义分割方法}
 
-Use \texttt{equation*} environment or \texttt{\textbackslash[...\textbackslash]}:
-\[ a^2 + b^2 = c^2.\]
 
-\subsection{（不）带编号多行公式}
+\subsection{基于领域泛化的语义分割方法}
 
-Use \texttt{align} environment:
-\begin{align}
-  S_n & = 1 + 2 + \cdots + n \\
-      & = \frac12 n(n+1).
-\end{align}
 
-Use \texttt{align*} environment:
-\begin{align*}
-  T_n & = 1^3 + 2^3 + \cdots + n^3 \\
-      & = \biggl(\frac{n(n+1)}{2}\biggr)^2 \\
-      & = S_n^2.
-\end{align*}
+\section{拟解决的科学问题}
 
-\subsection{矩阵}
 
-\[\begin{pmatrix}
-  a_{11} & a_{22} & a_{33} \\
-  a_{21} & a_{22} & a_{23} \\
-  a_{31} & a_{32} & a_{33} \\
-\end{pmatrix} \quad
-\begin{vmatrix}
-  a_{11} & a_{22} & a_{33} \\
-  a_{21} & a_{22} & a_{23} \\
-  a_{31} & a_{32} & a_{33} \\
-\end{vmatrix} \quad
-\begin{bmatrix}
-  a_{11} & a_{22} & a_{33} \\
-  a_{21} & a_{22} & a_{23} \\
-  a_{31} & a_{32} & a_{33} \\
-\end{bmatrix} \quad
-\begin{Bmatrix}
-  a_{11} & a_{22} & a_{33} \\
-  a_{21} & a_{22} & a_{23} \\
-  a_{31} & a_{32} & a_{33} \\
-\end{Bmatrix}\]
+\section{研究内容与思路}
+\label{1.3}
+在前期调研阶段，本课题通过对现有的图像修复技术以及基于参考图像的视觉任务的论文进行详细的调查研究，分析现有方法在面对大面积空洞区域修复时存在纹理细节不足和语义信息缺失的问题，探讨参考图像对于图像修复任务的重要性。考虑到目前基于参考的图像修复方法没有现成的开源数据集，因此，本课题将利用SIFT特征匹配算法，构建输入图像和参考图像对的数据集。
 
-\section{脚注测试}
+在构思方法阶段，本课题将结合自身经验和调研结果，选择合适的深度学习网络框架，探讨图像内容特征对齐和风格迁移等理论和实践方法。本课题将着重解决空洞区域周边信息和参考图像的对齐问题，并有效利用参考图像来恢复孔隙区域的纹理和语义信息。同时，本课题还需解决输入图像和参考图像之间风格不一致的问题。
 
-测试 \footnote{眼看他起朱楼，眼看他宴宾客，眼看他楼塌了。这青苔碧瓦堆，俺曾睡风流觉，将五十年兴亡看饱。
-金粉未消亡，闻得六朝香，满天涯烟草断人肠。怕催花信紧，风风雨雨，误了春光。}
+在实验结果分析阶段，本课题将从多个角度证明方法的可行性。例如，通过将本课题提出的模型与现有的SOTA模型在图像修复任务常用的几个指标上进行定量分析，同时生成的图片还将与现有SOTA模型生成的图片进行可视化对比等。最后，本课题将对完成的工作进行总结并展望未来的研究方向。
 
-测试 \footnote[3]{君不见，左纳言，右纳史，朝承恩，暮赐死。行路难，不在水，不在山，只在人情反覆间！}
 
 
-\section{引用测试}
 
-\subsection{参考文献}
+\section{本文组织框架}
+\label{1.4}
 
-测试 \cite{whu-bachelor:1,whu-bachelor:2,whu-bachelor:3,whu-bachelor:5,whu-bachelor:7}
+本文总共分为六个章节，阐述基于参考的图像修复任务的研究内容。各章节的具体安排如下：
 
-测试 \cite*{whu-bachelor:1,whu-bachelor:2,whu-bachelor:3,whu-bachelor:7}
+第一章是绪论。本章首先概述了图像修复任务的发展现状，接着分析了国内外研究人员对于图像修复理论基础以及基于参考的视觉任务研究，同时分析了当前主流技术存在的不足，结合国内外研究现状以及目前存在的主流技术提出本文的修复模型框架，并对论文的组织框架进行梳理。
 
+第二章是研究的相关技术。本章回顾了图像修复发展过程中所使用的理论和技术，主要包括图像生成的基本框架以及基于参考的视觉任务技术基础两方面。在图像生成的基本框架中，本文主要介绍了卷积神经网络、生成对抗网络以及transformer网络模型。在基于参考的视觉任务技术基础中，本文主要介绍了在参考图像处理过程中的常用技术，如SIFT特征提取算法、特征对齐技术和特征融合技术等方法。
 
+第三章是对基于参考图像的新数据集进行介绍。本章首先对新数据集进行概述，然后以伪代码的形式详细介绍了该数据集的构造方法，接着将该数据集与目前主流的常用于图像修复任务的数据集进行对比和分析。
 
-\section{图表测试}
+第四章详细介绍了本文提出的基于参考图像推理结构纹理特征的图像修复方法。本章首先对所提出的方法进行概述，接着详细介绍了本文方法的两个核心模块：（1）基于参考引导的相互编码解码网络；（2）特征对齐模块。之后介绍了该算法训练过程中用以监督的损失函数。接着对第四章提出的方法进相关实验和分析，最后对本章提出的算法进行小节。
 
-\begin{figure}[ht]
-  \centering
-  \includegraphics[width = 5cm]{whu-logo.pdf}
-  \caption{武汉大学校徽}
-  \label{fig:武汉大学校徽}
-\end{figure}
+第五章详细介绍了本文在第四章方法基础上扩展改进提出的基于多尺度参考图像像素块嵌入的图像修复方法。本章首先对所提出的方法进行概述，接着详细介绍了本文方法的两个核心模块：（1）参考像素块对齐模块；（2）参考像素块Transformer模块。之后对本章提出方法的相关实验和分析，从定性分析、定量分析以及复杂度分析来对比本文提出的方法和现有的先进方法，从关键模块和参考图像的影响进行了消融实验，对重要模块的输入输出进行了可视化验证分析，将提出的方法应用于现实世界中，同时给出失败案例，并给出原因分析。最后对本章内容进行小节。
 
-引用图~\ref{fig:武汉大学校徽}
-
-\begin{table}[ht]
-  \centering
-  \caption{%
-    简单的表格和引用 abc 123 %\cite{whu-bachelor:1}
-  }
-  \label{table:简单的表格}
-  \begin{tabular}{cc}
-    \hline
-    a & b \\ \hline
-    c & d \\ \hline
-    测试 & 文本 \\ \hline
-  \end{tabular}
-\end{table}
-
-引用表~\ref{table:简单的表格}
-
-
-\section{算法}
-
-\begin{algorithm}
-\caption{Simulation-optimization heuristic}\label{algorithm}
-\KwData{current period $t$, initial inventory $I_{t-1}$, initial capital $B_{t-1}$, demand samples}
-\KwResult{Optimal order quantity $Q^{\ast}_{t}$}
-$r\leftarrow t$\;
-$\Delta B^{\ast}\leftarrow -\infty$\;
-\While{$\Delta B\leq \Delta B^{\ast}$ and $r\leq T$}{$Q\leftarrow\arg\max_{Q\geq 0}\Delta B^{Q}_{t,r}(I_{t-1},B_{t-1})$\;
-$\Delta B\leftarrow \Delta B^{Q}_{t,r}(I_{t-1},B_{t-1})/(r-t+1)$\;
-\If{$\Delta B\geq \Delta B^{\ast}$}{$Q^{\ast}\leftarrow Q$\;
-$\Delta B^{\ast}\leftarrow \Delta B$\;}
-$r\leftarrow r+1$\;}
-\end{algorithm}
-
-引用 \autoref{algorithm}
-
-\section{已定义好的一些数学定理环境}
-
-
-\begin{definition}[测度]
-  (参见文献xxx) 这是一段文字 $E = m c^2$  （中文括号）和 (西文括号)
-\end{definition}
-
-\begin{theorem}
-  这是一段文字 $E = m c^2$
-\end{theorem}
-
-
-\begin{proof}
-  这是一段文字 $E = m c^2$
-\end{proof}
-
-\begin{proof}[定理xx的证明]
-  这是一段文字 $E = m c^2$
-\end{proof}
-
-\begin{example}
-  这是一段文字 $E = m c^2$
-\end{example}
-
-\begin{property}
-  这是一段文字 $E = m c^2$
-\end{property}
-
-\begin{proposition}
-  这是一段文字 $E = m c^2$
-\end{proposition}
-
-\begin{corollary}
-  这是一段文字 $E = m c^2$
-\end{corollary}
-
-\begin{lemma}
-  这是一段文字 $E = m c^2$
-\end{lemma}
-
-\begin{axiom}
-  这是一段文字 $E = m c^2$
-\end{axiom}
-
-\begin{counterexample}
-  这是一段文字 $E = m c^2$
-\end{counterexample}
-
-\begin{conjecture}
-  这是一段文字 $E = m c^2$
-\end{conjecture}
-
-\begin{question}
-  这是一段文字 $E = m c^2$
-\end{question}
-
-\begin{claim}
-  这是一段文字 $E = m c^2$
-\end{claim}
-
-\begin{remark}
-  这是一段文字 $E = m c^2$
-\end{remark}
-
-\begin{theorem}[Banach-Steinhaus]\label{thm:test}
-  设 $E$ 是 Banach 空间, $F$ 是赋范空间, $(u_i)_{i\in I}$ 是一族从 $E$ 到 $F$ 的有界线性算子,
-  即 $(u_i)_{i\in I}\subset \mathcal{B}(E,F)$. 若对每一点 $x\in E$, 有
-  $\sup_{i\in I} \|u_i(x)\|<\infty$, 则
-  \begin{equation}\label{eq:test1}
-    \sup_{i\in I} \|u_i\| < \infty.
-  \end{equation}
-\end{theorem}
-
-我想引用定理~\ref{thm:test} 和公式~\ref{eq:test1}
-
-
-定理括号测试：
-
-\begin{theorem}
-  测试
-  \begin{enumerate}
-    \item 中文（括号）没输入空格的效果
-    \item 中文 （括号） 输入空格的效果
-    \item 西文(括号)没输入空格的效果
-    \item 西文 (括号) 输入空格的效果
-  \end{enumerate}
-\end{theorem} 
-
-
-\begin{proof}
-  test
-  \[
-    \int_{0}^{1} x^2 \d x
-  \]
-\end{proof}
-
-\begin{proof}
-  test
-  \[
-    \int_{0}^{1} x^2 \d x \qedhere
-  \]
-\end{proof}
-
-
-\section{字体测试}
-字体测试：\\
-{宋体} {\heiti 黑体} {\kaishu 楷书} {\fangsong 仿宋}\\
-{\rmfamily 罗马字族} {\sffamily 无衬线字族} {\ttfamily 打字机}\\
-{\bfseries 粗体} {\itshape 意大利} {\slshape 倾斜}
-
-伪粗体测试：\\
-{\bfseries\songti 伪粗体} {\bfseries\kaishu 伪粗体} {\bfseries\heiti 伪粗体} {\bfseries\fangsong 伪粗体} {\bfseries 伪粗体}
-
-伪斜体测试：\\
-{\itshape\songti 伪斜体} {\itshape\kaishu 伪斜体} {\itshape\heiti 伪斜体} {\itshape\fangsong 伪斜体} {\itshape 伪斜体}
-
-叠加测试：\\
-{\bfseries\itshape 伪粗斜体} {\bfseries\sffamily 伪粗黑体} {\bfseries\ttfamily 伪粗仿宋} {\itshape\sffamily 伪斜黑体} {\itshape\ttfamily 伪斜仿宋}
-
-Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur.Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur.
+第六章是总结与展望。本章首先对本文研究成果给出的贡献以及创新点进行了归纳，阐明了本文所提出的图像修复方法中仍未解决的细节问题，以及今后基于参考的图像修复任务中可拓展改进的方向和应用场景的思考分析。
